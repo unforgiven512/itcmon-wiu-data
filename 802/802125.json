@@ -1,0 +1,117 @@
+{
+ "version": "1.0",
+ "description": "Auto-generated + merged WIU decoders",
+ "waysides": {
+    "780212501305": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"}
+      ]
+    },
+    "780212501403": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780212501405": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780212502703": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"}
+      ]
+    },
+    "780212502704": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
+      ]
+    },
+    "780212502705": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780212502903": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"}
+      ]
+    },
+    "780212503003": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"},
+        {"signal": "6"}
+      ]
+    },
+    "780212503203": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780212504003": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "780212504903": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"}
+      ]
+    },
+    "780212505203": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"}
+      ]
+    }
+ }
+}

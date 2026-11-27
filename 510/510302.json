@@ -1,0 +1,36 @@
+{
+ "version": "1.0",
+ "description": "Auto-generated + merged WIU decoders",
+ "waysides": {
+    "751030214010": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030214020": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
+    "751030214510": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030214520": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    }
+ }
+}

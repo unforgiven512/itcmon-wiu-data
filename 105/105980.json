@@ -1,0 +1,24 @@
+{
+ "version": "1.0",
+ "description": "Auto-generated + merged WIU decoders",
+ "waysides": {
+    "710598023410": {
+      "name": "",
+      "sig": "CP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"}
+      ]
+    },
+    "710598023510": {
+      "name": "",
+      "sig": "CP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    }
+ }
+}

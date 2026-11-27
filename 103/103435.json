@@ -1,0 +1,127 @@
+{
+ "version": "1.0",
+ "description": "Auto-generated + merged WIU decoders",
+ "waysides": {
+    "710343517005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"switch": "5"}
+      ]
+    },
+    "710343518505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"switch": "5"}
+      ]
+    },
+    "710343520505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343520506": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343521505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"}
+      ]
+    },
+    "710343522005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343522006": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343526005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"switch": "5"},
+        {"switch": "6"},
+        {"switch": "7"},
+        {"switch": "8"},
+        {"switch": "9"}
+      ]
+    },
+    "710343526505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "710343527505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343528005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
+    "710343529005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "710343529505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"}
+      ]
+    }
+ }
+}
