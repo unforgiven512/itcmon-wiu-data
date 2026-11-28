@@ -2,6 +2,42 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "751030210510": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030211010": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
+    "751030211510": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030212010": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030213510": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
     "751030214010": {
       "name": "",
       "sig": "UNK",
@@ -30,6 +66,13 @@
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
+      ]
+    },
+    "751030286626": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
       ]
     }
  }

@@ -2,6 +2,13 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "751030300510": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
     "751030300810": {
       "name": "",
       "sig": "UNK",
@@ -67,6 +74,14 @@
       "sig": "UNK",
      "ind": [
         {"switch": "1"}
+      ]
+    },
+    "751030305010": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
       ]
     }
  }
