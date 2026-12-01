@@ -4,14 +4,14 @@
  "waysides": {
     "751030300510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030300810": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
@@ -19,7 +19,7 @@
     },
     "751030301010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
@@ -27,14 +27,14 @@
     },
     "751030301020": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030301510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"},
@@ -43,45 +43,66 @@
     },
     "751030302010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030302510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030303010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030303510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030304010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030304034": {
+      "name": "",
+      "sig": "METX",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "751030304510": {
+      "name": "",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030305010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"signal": "1"},
         {"signal": "2"}
+      ]
+    },
+    "751030307510": {
+      "name": "",
+      "sig": "METX",
+     "ind": [
+        {"switch": "1"}
       ]
     }
  }

@@ -2,16 +2,23 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "751030210010": {
+      "name": "",
+      "sig": "METX",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
     "751030210510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030211010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
@@ -19,35 +26,43 @@
     },
     "751030211510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030212010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
+    "751030212020": {
+      "name": "",
+      "sig": "METX",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
     "751030213510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030214010": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030214020": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
@@ -55,14 +70,14 @@
     },
     "751030214510": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]
     },
     "751030214520": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
@@ -70,7 +85,7 @@
     },
     "751030286626": {
       "name": "",
-      "sig": "UNK",
+      "sig": "METX",
      "ind": [
         {"switch": "1"}
       ]

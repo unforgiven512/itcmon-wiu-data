@@ -1,0 +1,13 @@
+{
+ "version": "1.0",
+ "description": "Auto-generated + merged WIU decoders",
+ "waysides": {
+    "778065019055": {
+      "name": "",
+      "sig": "UNK",
+     "ind": [
+        {"signal": "1"}
+      ]
+    }
+ }
+}

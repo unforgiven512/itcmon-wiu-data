@@ -1,20 +1,20 @@
 {
- "version": "1.0",
- "description": "Auto-generated + merged WIU decoders",
- "waysides": {
+  "version": "1.0",
+  "description": "Auto-generated + merged WIU decoders",
+  "waysides": {
     "780221000103": {
       "name": "",
       "sig": "UP",
-     "ind": [
+      "ind": [
         {"signal": "1"}
       ]
     },
     "780221000303": {
       "name": "",
       "sig": "UP",
-     "ind": [
+      "ind": [
         {"signal": "1"}
       ]
     }
- }
+  }
 }

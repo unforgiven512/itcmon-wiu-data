@@ -2,6 +2,20 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "780216501503": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"}
+      ]
+    },
     "780216501603": {
       "name": "",
       "sig": "UP",
@@ -16,6 +30,52 @@
      "ind": [
         {"signal": "1"},
         {"signal": "2"}
+      ]
+    },
+    "780216501703": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
+      ]
+    },
+    "780216501704": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
+      ]
+    },
+    "780216501903": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
+      ]
+    },
+    "780216501904": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"}
+      ]
+    },
+    "780216502303": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780216502304": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
       ]
     },
     "780216502403": {
@@ -48,6 +108,28 @@
         {"signal": "2"},
         {"signal": "3"},
         {"signal": "4"}
+      ]
+    },
+    "780216503504": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
+      ]
+    },
+    "780216503903": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"signal": "1"}
+      ]
+    },
+    "780216504103": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"signal": "1"}
       ]
     },
     "780216599903": {

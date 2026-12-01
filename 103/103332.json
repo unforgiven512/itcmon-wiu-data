@@ -1,25 +1,25 @@
 {
- "version": "1.0",
- "description": "Auto-generated + merged WIU decoders",
- "waysides": {
+  "version": "1.0",
+  "description": "Auto-generated + merged WIU decoders",
+  "waysides": {
     "710333235505": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"switch": "1"}
       ]
     },
     "710333236505": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"switch": "1"}
       ]
     },
     "710333238005": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"signal": "1"},
         {"signal": "2"},
         {"signal": "3"},
@@ -29,7 +29,7 @@
     "710333238505": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"signal": "1"},
         {"signal": "2"},
         {"signal": "3"}
@@ -38,7 +38,7 @@
     "710333239005": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"signal": "1"},
         {"signal": "2"},
         {"signal": "3"}
@@ -47,14 +47,14 @@
     "710333241505": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"switch": "1"}
       ]
     },
     "710333243005": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"signal": "1"},
         {"signal": "2"},
         {"signal": "3"}
@@ -63,7 +63,7 @@
     "710333243006": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"signal": "1"},
         {"signal": "2"},
         {"signal": "3"}
@@ -72,11 +72,11 @@
     "710333245505": {
       "name": "",
       "sig": "CN",
-     "ind": [
+      "ind": [
         {"switch": "1"},
         {"switch": "2"},
         {"switch": "3"}
       ]
     }
- }
+  }
 }

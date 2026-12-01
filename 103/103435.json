@@ -2,6 +2,80 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "710343506005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"}
+      ]
+    },
+    "710343506505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"switch": "5"},
+        {"switch": "6"},
+        {"switch": "7"},
+        {"switch": "8"},
+        {"switch": "9"}
+      ]
+    },
+    "710343510005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"},
+        {"signal": "6"}
+      ]
+    },
+    "710343511505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"switch": "1"}
+      ]
+    },
+    "710343512005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343515005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343515006": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
     "710343517005": {
       "name": "",
       "sig": "CN",
@@ -121,6 +195,85 @@
       "sig": "CN",
      "ind": [
         {"switch": "1"}
+      ]
+    },
+    "710343530005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343530006": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343533005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343533006": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343534005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
+    "710343534505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "710343535505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"switch": "1"},
+        {"switch": "2"}
+      ]
+    },
+    "710343537005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"}
+      ]
+    },
+    "710343538505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
       ]
     },
     "710343559273": {
