@@ -2,6 +2,17 @@
  "version": "1.0",
  "description": "Auto-generated + merged WIU decoders",
  "waysides": {
+    "710343500621": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"},
+        {"switch": "5"}
+      ]
+    },
     "710343506005": {
       "name": "",
       "sig": "CN",
@@ -39,6 +50,18 @@
         {"signal": "6"}
       ]
     },
+    "710343510505": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"},
+        {"switch": "1"}
+      ]
+    },
     "710343511505": {
       "name": "",
       "sig": "CN",
@@ -50,6 +73,15 @@
       ]
     },
     "710343512005": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343512006": {
       "name": "",
       "sig": "CN",
      "ind": [
@@ -136,6 +168,15 @@
       ]
     },
     "710343522006": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
+    },
+    "710343522554": {
       "name": "",
       "sig": "CN",
      "ind": [
@@ -282,6 +323,17 @@
      "ind": [
         {"switch": "1"},
         {"switch": "2"}
+      ]
+    },
+    "710343571825": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"switch": "4"}
       ]
     }
  }

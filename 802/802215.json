@@ -112,6 +112,18 @@
         {"signal": "3"},
         {"signal": "4"}
       ]
+    },
+    "780221501803": {
+      "name": "",
+      "sig": "UP",
+     "ind": [
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"},
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"}
+      ]
     }
  }
 }
