@@ -78,6 +78,21 @@
         {"signal": "3"}
       ]
     },
+    "710333245441": {
+      "name": "",
+      "sig": "CN",
+     "ind": [
+        {"signal": "1"},
+        {"signal": "2"},
+        {"signal": "3"},
+        {"signal": "4"},
+        {"signal": "5"},
+        {"signal": "6"},
+        {"switch": "1"},
+        {"switch": "2"},
+        {"switch": "3"}
+      ]
+    },
     "710333245505": {
       "name": "",
       "sig": "CN",
